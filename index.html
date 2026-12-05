@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi vida eres tú</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="welcomeScreen" class="welcome-overlay">
+      <div class="welcome-content">
+        <h1 id="typingText" class="fade-text">Mi amor por ti.</h1>
+        <p id="subText" class="fade-text-sub">Un mes, y aún asi siento conocerte una vida entera.</p>
+        <button class="btn-open" onclick="enterWebsite()">
+          El incio de todo
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-fixed"></div>
+    <div class="star-overlay"></div>
+
+    <main id="mainContent" class="hidden-content">
+      <section class="hero active">
+        <div class="hero-content">
+          <h1>Nosotros, en el tiempo.</h1>
+          <p class="subtitle">
+            Cada segundo que pasa es una historia que nos pertenece.
+          </p>
+
+          <div class="timer-wrapper">
+            <div class="time-segment">
+              <span id="days">00</span>
+              <span class="label">DIAS</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="hours">00</span>
+              <span class="label">HORAS</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="minutes">00</span>
+              <span class="label">MINUTOS</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="seconds">00</span>
+              <span class="label">SEGUNDOS</span>
+            </div>
+          </div>
+
+          <button
+            onclick="scrollToSection('playlist')"
+            class="scroll-indicator"
+            aria-label="Scroll Down"
+          >
+            <i class="fas fa-arrow-down"></i>
+          </button>
+        </div>
+      </section>
+
+      <section id="playlist" class="section">
+        <div class="section-header reveal">
+          <h2>Nosotros en canciones</h2>
+          <p>Melodías que cuentan nuestra historia</p>
+        </div>
+
+        <div class="track-list reveal">
+          <div
+            id="track-perfect"
+            class="track-item"
+            onclick="playSong('perfect')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>Her</h3>
+              <p>JVKE</p>
+            </div>
+            <div class="track-duration">2:51</div>
+          </div>
+
+          <div
+            id="track-thousand"
+            class="track-item"
+            onclick="playSong('thousand')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>Ordinary</h3>
+              <p>Alex Warren</p>
+            </div>
+            <div class="track-duration">3:06</div>
+          </div>
+
+          <div
+            id="track-allofme"
+            class="track-item"
+            onclick="playSong('allofme')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>I Tuoi Particolari</h3>
+              <p>Ultimo</p>
+            </div>
+            <div class="track-duration">3:46</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stories" class="section">
+        <div class="section-header reveal">
+          <h2>Cada instante nos trajo aquí</h2>
+          <p>
+            Desde aquel simple «feliz cumpleaños» hasta el día en que te pedí ser mi novia. El camino más bonito que tengo la fortuna de recorrer junto a ti. ♡
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-box left reveal">
+            <div class="date-badge">19 de Julio de 2026</div>
+            <div class="box-content">
+              <h3><i class="fas fa-comments"></i> Primera Notificación</h3>
+              <p>
+                Partimos la historia con un simple "Feliz cumpleaños". Nunca imaginé que ese mensaje sería el inicio de algo tan especial. Desde ese momento, cada notificación tuya se convirtió en un pequeño tesoro para mí.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">23 de Agosto de 2026</div>
+            <div class="box-content">
+              <h3><i class="fas fa-coffee"></i> Nuestro Primer Encuentro</h3>
+              <p>
+                El corazón latía más rápido de lo habitual. Tropece por los nervios y me hice heridas pero lo peor fue que me viste así, y aún así me sonreíste. En ese instante supe que quería ver esa sonrisa todos los días. Ese dia hablamos y nos reímos, y me di cuenta que quería pasar la vida entera contigo.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">24 de Agosto de 2026</div>
+            <div class="box-content">
+              <h3><i class="fas fa-moon"></i> Conversaciones de Medianoche</h3>
+              <p>
+                Y, pensar que al dia siguiente como en muchas otras siguientes ocasiones, nos quedabamos en llamada por horas hablando de todo y de nada, y me di cuenta que no quería que esa llamada terminara nunca. Y así fue, hasta que nos quedamos dormidos juntos, y despertamos juntos.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box left reveal">
+            <div class="date-badge">8 de Noviembre de 2026</div>
+            <div class="box-content">
+              <h3><i class="fas fa-heart"></i> Empezamos</h3>
+              <p>
+                Si bien es cierto creo que ambos considerabamos que ya eramos algo más que amigos, ese día lo confirmamos. Decirte "quiero que seas mi novia" fue un momento que nunca olvidaré. Escucharte decir "sí" fue como escuchar la melodía más hermosa que jamás haya existido. Desde ese instante, supe que quería recorrer la vida a tu lado, enfrentando juntos cada desafío y celebrando cada alegría.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">8 de Diciembre de 2026</div>
+            <div class="box-content">
+              <h3><i class="fas fa-gift"></i> Envejecemos Juntos?</h3>
+              <p>
+                Hoy cumplimos nuestro primer mes juntos y no puedo evitar sonreír al recordar cada instante que hemos compartido. Desde nuestras risas hasta nuestros silencios, cada momento ha sido un regalo. Gracias por ser mi compañera, mi confidente y mi amor. Espero que este sea solo el comienzo de una vida llena de aventuras y recuerdos juntos. Espero esta web forme parte de nuestra historia, y que cada vez que la veamos, recordemos lo lejos que hemos llegado y lo mucho que nos queda por vivir. Te amo con todo mi corazón y recuerda que eres la niña de mi vida.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header reveal">
+          <h2>Momentos para recordar</h2>
+        </div>
+        <div class="gallery-container reveal">
+          <div class="polaroid rotate-left">
+            <img
+              src="myimages/nuestrocomienzo.jpeg"
+              alt="Foto 1"
+            />
+            <div class="caption">Como que quien soy? El amor de tu vida gil!</div>
+          </div>
+          <div class="polaroid rotate-right">
+            <img
+              src="myimages/tequiero.jpeg"
+              alt="Foto 2"
+            />
+            <div class="caption">Pronto seria un Te Amo y luego mil más pero no lo sabiamos. ♡ </div>
+          </div>
+          <div class="polaroid rotate-left">
+            <img
+              src="myimages/horasllamada.jpeg"
+              alt="Foto 3"
+            />
+            <div class="caption">Y pensar que siempre solias dormir temprano, pero en ocasiones nos quedabamos juntos toda la madrugada, de verdad TE AMO. </div>
+          </div>
+          <div class="polaroid rotate-left">
+            <img
+              src="myimages/niñahermosa.jpeg"
+              alt="Foto 4"
+            />
+            <div class="caption">Tuviste la confianza de mostrarme tu niñez, y gracias mi niña, permiteme cuidarte ahora y siempre. ♡</div>
+          </div>
+          <div class="polaroid rotate-left">
+            <img
+              src="myimages/noviosalfin.jpeg"
+              alt="Foto 5"
+            />
+            <div class="caption">Y aqui empezó oficialmente todo, con mariposas en el estomago y unos nervios que me sobrepasaban, pero salio tan bien. Que me considero la persona mas afortunada en el mundo. Te amo ♡</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section closing-section reveal">
+        <div class="closing-content">
+          <h2 class="gradient-text-big">
+            Cada recuerdo nuestro<br />vivirá aquí<br /><span
+              class="highlight-pink"
+              >por siempre</span
+            >
+          </h2>
+
+          <div class="glow-box">
+            <i
+              class="fas fa-heart heart-beat"
+              id="loveIcon"
+              onclick="createHeartShower()"
+            ></i>
+            <p>
+              Este será nuestro pequeño refugio, donde cada sonrisa, cada abrazo y cada mirada permanecerán guardados para siempre.
+              Que este rincón nos recuerde que el amor verdadero perdura más allá del tiempo y que, pase lo que pase, mi corazón siempre latirá por ti.
+              Porque cada instante contigo merece ser eterno. ♡
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>Dedicada a la persona más increible que pude conocer, a la niña de mi vida: Andrea ♡</p>
+      </footer>
+    </main>
+
+    <div class="music-floater" id="playerBar">
+      <div class="floater-info">
+        <div class="equalizer"><span></span><span></span><span></span></div>
+        <span id="currentSongTitle" class="song-title">Pilih lagu...</span>
+      </div>
+      <button
+        onclick="toggleMusic()"
+        class="btn-control"
+        aria-label="Play Music"
+      >
+        <i class="fas fa-play" id="mainPlayIcon"></i>
+      </button>
+    </div>
+
+    <audio id="myAudio" loop>
+      <source src="myAudio/shestheone.mp3" type="audio/mp3" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
