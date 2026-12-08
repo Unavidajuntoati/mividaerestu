@@ -682,26 +682,48 @@ footer {
   .fade-text {
     font-size: 2.5rem;
   }
+
   .hero h1 {
-    font-size: 3.5rem;
+    font-size: 2.5rem;
   }
+
   .gradient-text-big {
     font-size: 2rem;
   }
+
+  /* CONTADOR RESPONSIVE */
   .timer-wrapper {
-    padding: 20px;
-    gap: 8px;
+    width: 100%;
+    max-width: 100%;
+    padding: 18px 10px;
+    gap: 5px;
+    justify-content: space-evenly;
+    margin: 0 auto;
   }
+
+  .time-segment {
+    min-width: 0;
+    flex: 1;
+  }
+
   .time-segment span:first-child {
-    font-size: 1.8rem;
+    font-size: clamp(1.3rem, 6vw, 1.8rem);
   }
+
+  .time-segment .label {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+  }
+
   .separator {
-    font-size: 1.5rem;
-    margin-top: 0;
+    font-size: 1.2rem;
+    margin-top: -5px;
   }
+
   .polaroid {
     width: 90%;
   }
+
   .timeline::before {
     left: 20px;
   }
